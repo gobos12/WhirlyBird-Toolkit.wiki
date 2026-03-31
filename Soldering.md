@@ -30,7 +30,7 @@ Use a wire cutter to break up the female header pins to fit the holes on the PCB
 Tip: When soldering the header pins onto the board, soldering the ends on first and test the fit for each component. If its too narrow or too crooked, adjust the header pins by melting the solder on one end and moving the pins into place. 
 
 <div align="center">
-<img alt="headers_with_arrows" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_with_arrows.png" width=500px>
+<img alt="headers_with_arrows" src="https://github.com/user-attachments/assets/09dede52-a983-492b-9cc9-453aaa584618" width=500px>
 </div>
 
 ### Screw terminals
@@ -46,7 +46,7 @@ Make sure that the polarity of the capacitor matches the polarity on the board b
 To turn the device on and off, you can solder the power wire of the 3.7V battery to a toggle switch. Cut the red wire of the battery in half. Solder the wire connected to the battery to the outer pin ("off"), and solder the wire connected to the JST to the inner pin ("on"). Make sure to use heat shrink to protect the soldered connections. The switch should look like this: 
 
 <div align="center">
-<img alt="lipo_switch" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/lipo_switch.jpg" width=500px>
+<img alt="lipo_switch" src="https://github.com/user-attachments/assets/e2cd2071-58a6-40bf-b72e-2789f54fef62" width=500px>
 </div>
 
 > [!CAUTION]
@@ -57,6 +57,6 @@ Check the polarity of the JST connector on the microcontroller before connecting
 The final PCB should look like this:
 
 <div align="center">
-<img alt="headers_no_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_no_comps.jpg" width=400px>
-<img alt="headers_with_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_with_comps.jpg" width=400px>
+<img alt="headers_no_comps" src="https://github.com/user-attachments/assets/599b3753-d886-409d-aba2-f156a48e5a22" width=400px>
+<img alt="headers_with_comps" src="https://github.com/user-attachments/assets/01248206-597b-47c5-865c-704e59dc6202" width=400px>
 </div>
