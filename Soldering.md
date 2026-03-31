@@ -27,7 +27,8 @@ Use a wire cutter to break up the female header pins to fit the holes on the PCB
 - Stepstick: 2x8
 - DRV8874: 2x7
 
-Tip: When soldering the header pins onto the board, soldering the ends on first and test the fit for each component. If its too narrow or too crooked, adjust the header pins by melting the solder on one end and moving the pins into place. 
+> [!TIP]
+When soldering the header pins onto the board, soldering the ends on first and test the fit for each component. If its too narrow or too crooked, adjust the header pins by melting the solder on one end and moving the pins into place. 
 
 <div align="center">
 <img alt="headers_with_arrows" src="https://github.com/user-attachments/assets/09dede52-a983-492b-9cc9-453aaa584618" width=500px>
@@ -50,8 +51,7 @@ To turn the device on and off, you can solder the power wire of the 3.7V battery
 </div>
 
 > [!CAUTION]
-Check the polarity of the JST connector on the microcontroller before connecting the LiPo battery. If the polarity of the battery does not match the polarity of the MCU, then swap the wires in the male JST connector on the battery. Ensure the switch is in the "off" position, and be careful not to let the positive and negative connections touch.
-
+Check the polarity of the JST connector on the microcontroller before connecting the LiPo battery. If the polarity of the battery does not match the polarity of the MCU, then swap the wires in the male JST connector on the battery. Visit [this Digikey blog](https://www.digikey.com/en/maker/blogs/2025/reversing-the-polarity-on-lipo-battery-jst-connectors) for detailed step-by-step instructions on flipping the polarity of JST connectors. 
 
 ***
 The final PCB should look like this:
