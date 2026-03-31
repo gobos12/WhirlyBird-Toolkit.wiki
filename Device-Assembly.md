@@ -57,6 +57,13 @@ To hold the odorants in the whirly bird, cut up a sponge so that it fits in the 
 <img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/cbeec8fc-a218-4625-90d1-f42ee6e215df" width=400px>
 </div>
 
+### Motor Driver Set-up
+
+Before connected the wires from the motors to the PCB, the current limit on the A4988 motor driver must be adjusted. Follow the links below for detailed instructions on adjusting the current limit for your driver.
+
+- [A4988 Stepper Motor Driver Carrier: Current Limiting](https://www.pololu.com/product/1182#:~:text=enable%20the%20board.-,Current%20limiting,-One%20way%20to)
+- [StepStick: Adjusting and testing the current](https://reprap.org/wiki/StepStick#Adjusting_and_testing_the_current)
+
 ### Component Placement
 
 The funnel insert can be pushed into the inner push-to-connect fitting. Before inserting the fan into the funnel, the 3.7V LiPo battery with the [connected toggle switch](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering#lipo-battery) should be inserted into the hole on the opposite side of the funnel, as shown in the images below. Once secured, the fan and 11.1V battery can be placed inside the housing. 
