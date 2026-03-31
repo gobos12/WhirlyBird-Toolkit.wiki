@@ -57,6 +57,6 @@ Check the polarity of the JST connector on the microcontroller before connecting
 The final PCB should look like this:
 
 <div align="center">
-<img alt="headers_no_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_no_comps.jpg" width=500px>
-<img alt="headers_with_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_with_comps.jpg" width=500px>
+<img alt="headers_no_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_no_comps.jpg" width=400px>
+<img alt="headers_with_comps" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/headers_with_comps.jpg" width=400px>
 </div>
