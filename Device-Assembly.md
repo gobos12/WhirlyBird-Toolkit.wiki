@@ -1,20 +1,25 @@
 ## Items needed
 
-- 3D printed parts
-- Soldered PCB
-- Stepper motor
-- Fan
-- Self-healing injection ports
-- M2.5 Screws
-- male T-plug
-- ESP32 microcontroller
-- Stepstick
-- DRV8874
-- Pneumatic connectors (Elbow, straight)
+| quantity | item |
+| :---: | :--- |
+| | 3D Printed Parts |
+| 1 | [Soldered PCB](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering) |
+| 1 | [Bipolar Stepper Motor](https://www.amazon.com/STEPPERONLINE-Bipolar-Stepper-22-6oz-Extruder/dp/B00PNEQ79Q/ref=pd_ci_mcx_di_int_sccai_cn_d_sccl_1_2/139-9856564-1198653?pd_rd_w=4JyAg&content-id=amzn1.sym.751acc83-5c05-42d0-a15e-303622651e1e&pf_rd_p=751acc83-5c05-42d0-a15e-303622651e1e&pf_rd_r=SBNCHBW8GVN8R1NES49F&pd_rd_wg=SHADj&pd_rd_r=339b7a33-0ff6-4fee-91b0-f9a9758cd403&pd_rd_i=B00PNEQ79Q&psc=1) |
+| 1 | [Brushless Fan](https://www.amazon.com/GDSTIME-Brushless-Computer-Centrifugal-Humidifier/dp/B0DHKJDW7J/ref=sxin_18_pa_sp_search_thematic_sspa?content-id=amzn1.sym.725e10a1-57f4-4492-8b7c-8d466bc87003%3Aamzn1.sym.725e10a1-57f4-4492-8b7c-8d466bc87003&crid=JJD64IQ8ENMD&cv_ct_cx=12V%2BDC%2Bbrushless%2Bblower&keywords=12V%2BDC%2Bbrushless%2Bblower&pd_rd_i=B0DHKJDW7J&pd_rd_r=fed0dfa3-9672-407e-b12c-4ce9865ea76f&pd_rd_w=W4hrE&pd_rd_wg=w7Mq4&pf_rd_p=725e10a1-57f4-4492-8b7c-8d466bc87003&pf_rd_r=H0C4AF3YR03QZF7XFCD7&qid=1770930609&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=12v%2Bdc%2Bbrushless%2Bblowe%2Caps%2C174&sr=1-4-6e60e730-e094-43e9-99e8-1a4854cd27ff-spons&aref=5tNrDqhPuF&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1) |
+| 4 | Self-Healing Injection Ports |
+| 6 | M3x8mm Screws |
+| 1 | M3x6mm Screws |
+| 2 | M2.5x6mm Screws |
+| 1 | [Male T-Plug Connector](https://www.amazon.com/5Pairs-Connector-Female-Silicone-Battery/dp/B0B4H5S3T5?dib=eyJ2IjoiMSJ9.7CN35vCLPkWRlUmPXM9SDIv7ETH689EHK3EpmTS0hmfdN78mDfSjutxFKeNpgaVrObc_JQi7Ma8vaNiCVcjgAmA0jz4RjGJVKhIbISzGdunsb53fsbXCzwuOoF0ck-FDK06IMmTcbOkMqvP21MdCQUd81mZrhzKq1U5jzETHZD1z1yh2vhWGDsP75gk9wIPxqfv6Achcx8M8UV8_pSOpO7_-iBUdaB_fkkYlt6AkY_Q.DWC5IQ4lYOSphqYOin4xrL94mxsifQ-SBiV-38ZB1uc&dib_tag=se&keywords=t%2Bconnector%2Bfemale&qid=1771868174&sr=8-3&th=1) |
+| 1 | [ESP32 Microcontroller](https://www.sparkfun.com/sparkfun-thing-plus-esp32-c6.html) |
+| 1 | [A4988 Motor Driver (StepStick)](https://www.amazon.com/HiLetgo-Stepstick-Stepper-Printer-Compatible/dp/B07BND65C8/ref=pd_bxgy_d_sccl_1/139-9856564-1198653?pd_rd_w=Ex2Ja&content-id=amzn1.sym.9bef5913-5870-4504-8883-3ba89d7f8e39&pf_rd_p=9bef5913-5870-4504-8883-3ba89d7f8e39&pf_rd_r=9KSC547SN5RBJGPQT4KT&pd_rd_wg=NIvZh&pd_rd_r=d8693c8f-fdf6-47c1-80dc-bf277b1de165&pd_rd_i=B07BND65C8&psc=1) |
+| 1 | [DRV8874 Motor Driver](https://www.pololu.com/product/4035) |
+| 1 | [Pneumatic Male Elbow Push to Connect Fitting (PL-3/8-N2)](https://www.amazon.com/TAILONZ-PNEUMATIC-Fittings-PL-3-8-N2/dp/B07R87H7S8?th=1) |
+| 1 | [Pneumatic Male Straight Push to Connect Fitting (PC-3/8-N2)](https://www.amazon.com/TAILONZ-PNEUMATIC-Straight-PC-3-8-N2/dp/B08F4XSLWK?th=1) |
 
 ## Tools needed
-- Screw driver
-- Hex wrench (2.5mm)
+- Phillips-Head Screwdriver
+- Hex wrench (2mm, 2.5mm)
 - Scissors
 
 ## Instructions
@@ -35,9 +40,13 @@
 
 3. Slide the spinner onto the stepper motor. A screw hole is located in one of the four compartments of the spinner to secure the spinner to the stepper motor. Use a M3x6mm screw and tighten it to the spinner to ensure it moves with the stepper motor. 
 
-4. For the spinner's top, insert the self-healing injection ports into the four larger holes so they lay flush. Before securing the lid to the spinner, place sponges in three of the four compartments. We leave one compartment empty to act as the clean air channel for filtering out odorants. More detailed instructions are in the [Odorants](url) section below.
+4. For the spinner's top, insert the self-healing injection ports into the four larger holes so they lay flush to the lid. Before securing the lid to the spinner, place sponges in three of the four compartments. Leave one compartment empty to act as the clean air channel for filtering out odors. More detailed instructions are in the [Odorants](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Device-Assembly#odorants) section below.
 
-5. Slide the stepper motor into the main housing such that the 90 degree push-to-connect fitting is outside the housing, and the straight connector is inside. Make sure the wiring for the stepper motor is accessible inside the housing. 
+5. Slide the stepper motor into the main housing such that the elbow push-to-connect fitting is outside the housing, and the straight connector is inside. Make sure the wiring for the stepper motor is accessible inside the housing. 
+
+<div align="center">
+<img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/c97f3c6d-a547-43db-8837-f1144e6002aa" width=400px>
+</div>
 
 ### Odorants
 
@@ -51,8 +60,6 @@ To hold the odorants in the whirly bird, cut up a sponge so that it fits in the 
 ### Component Placement
 
 The funnel insert can be pushed into the inner push-to-connect fitting. Before inserting the fan into the funnel, the 3.7V LiPo battery with the [connected toggle switch](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering#lipo-battery) should be inserted into the hole on the opposite side of the funnel, as shown in the images below. Once secured, the fan and 11.1V battery can be placed inside the housing. 
-
-
 
 From here, insert wires from stepper motor, fan, and T-plug connector into appropriate screw terminals on the PCB. Wires must line up with pins:
 - 1A/1B/2B/2A from motor driver must match the correct wires on the stepper motor
