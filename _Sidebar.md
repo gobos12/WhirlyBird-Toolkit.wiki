@@ -1,1 +1,0 @@
-[3D Print](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/3D-Print)
