@@ -29,13 +29,13 @@
 1. Screw the pneumatic male elbow push-to-connect fitting & pneumatic male straight push-to-connect fitting into the chamber housing. 
 
 <div align="center">
-<img alt="spinner_with_sponges" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/spinner_with_pipes.jpg" width=400px>
+<img alt="spinner_with_pipes" src="https://github.com/user-attachments/assets/58ad5f5a-ed14-494b-b933-2f40e35b1b64" width=400px>
 </div>
 
 2. Insert the stepper motor into the hole on the bottom of the chamber housing, such that the chamber housing is sitting on top of the stepper motor. Use the M3x8 screws to secure the stepper motor to the chamber housing.
 
 <div align="center">
-<img alt="spinner_with_sponges" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/spinner_with_stepper.jpg" width=400px>
+<img alt="spinner_with_stepper" src="https://github.com/user-attachments/assets/58c57cf4-e4e2-4cf4-b10c-53d32f68b1cc" width=400px>
 </div>
 
 3. Slide the spinner onto the stepper motor. A screw hole is located in one of the four compartments of the spinner to secure the spinner to the stepper motor. Use a M3x6mm screw and tighten it to the spinner to ensure it moves with the stepper motor. 
@@ -45,7 +45,7 @@
 5. Slide the stepper motor into the main housing such that the elbow push-to-connect fitting is outside the housing, and the straight connector is inside. Make sure the wiring for the stepper motor is accessible inside the housing. 
 
 <div align="center">
-<img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/c97f3c6d-a547-43db-8837-f1144e6002aa" width=400px>
+<img alt="spinner_in_outer_housing" src="https://github.com/user-attachments/assets/c97f3c6d-a547-43db-8837-f1144e6002aa" width=400px>
 </div>
 
 ### Odorants
@@ -53,8 +53,8 @@
 To hold the odorants in the whirly bird, cut up a sponge so that it fits in the provided inserts in each compartment. The sponge should occupy the inner corners of the compartments, directly beneath the self-healing injection ports. 
 
 <div align="center">
-<img alt="spinner_with_sponges" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/spinner_with_sponges.jpg" width=400px>
-<img alt="spinner_with_lid" src="https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/docs/img/spinner_with_lid.jpg" width=400px>
+<img alt="spinner_with_sponges" src="https://github.com/user-attachments/assets/8f75a826-0a44-4732-a9da-033dba90f083" width=400px>
+<img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/cbeec8fc-a218-4625-90d1-f42ee6e215df" width=400px>
 </div>
 
 ### Component Placement
@@ -68,5 +68,5 @@ From here, insert wires from stepper motor, fan, and T-plug connector into appro
 
 Once connected, the PCB and wires can be tucked into the housing. The final assembly should look like this: 
 <div align="center">
-<img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/e1e5e537-9824-4b77-88c7-14dc020ee0f5" width=400px>
+<img alt="final_assembly" src="https://github.com/user-attachments/assets/42a322d0-0862-42ee-abc6-61b825d16c8e" width=500px>
 </div>
