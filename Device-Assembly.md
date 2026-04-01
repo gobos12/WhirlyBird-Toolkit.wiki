@@ -26,13 +26,15 @@
 
 ### 3D Print
 
-1. Screw the pneumatic male elbow push-to-connect fitting & pneumatic male straight push-to-connect fitting into the chamber housing. 
+A detailed list of each 3D printed component can be found here: [3D Print](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/3D-Print)
+
+1. Screw the pneumatic male elbow push-to-connect fitting & pneumatic male straight push-to-connect fitting into the spinner housing. 
 
 <div align="center">
 <img alt="spinner_with_pipes" src="https://github.com/user-attachments/assets/58ad5f5a-ed14-494b-b933-2f40e35b1b64" width=400px>
 </div>
 
-2. Insert the stepper motor into the hole on the bottom of the chamber housing, such that the chamber housing is sitting on top of the stepper motor. Use the M3x8 screws to secure the stepper motor to the chamber housing.
+2. Insert the stepper motor into the hole on the bottom of the spinner housing, such that the spinner housing is sitting on top of the stepper motor. Use the M3x8 screws to secure the stepper motor to the spinner housing.
 
 <div align="center">
 <img alt="spinner_with_stepper" src="https://github.com/user-attachments/assets/58c57cf4-e4e2-4cf4-b10c-53d32f68b1cc" width=400px>
@@ -45,7 +47,7 @@
 5. Slide the stepper motor into the main housing such that the elbow push-to-connect fitting is outside the housing, and the straight connector is inside. Make sure the wiring for the stepper motor is accessible inside the housing. 
 
 <div align="center">
-<img alt="spinner_in_outer_housing" src="https://github.com/user-attachments/assets/c97f3c6d-a547-43db-8837-f1144e6002aa" width=400px>
+<img alt="spinner_in_outer_housing" src="https://github.com/user-attachments/assets/62c1925b-ae13-4fc9-a699-0508606c7890" width=500px>
 </div>
 
 ### Odorants
@@ -66,7 +68,11 @@ Before connected the wires from the motors to the PCB, the current limit on the 
 
 ### Component Placement
 
-The funnel insert can be pushed into the inner push-to-connect fitting. Before inserting the fan into the funnel, the 3.7V LiPo battery with the [connected toggle switch](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering#lipo-battery) should be inserted into the hole on the opposite side of the funnel, as shown in the images below. Once secured, the fan and 11.1V battery can be placed inside the housing. 
+The funnel can be inserted into the inner push-to-connect fitting. It should sit snugly in the push-to-connect fitting, such that you can't tug it out without pushing down the pneumatic connector. Before inserting the fan into the funnel, the 3.7V LiPo battery with the [connected toggle switch](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering#lipo-battery) should be inserted into the hole on the opposite side of the funnel, as shown in the images below. Once secured, the fan and 11.1V battery can be placed inside the housing. 
+
+<div align="center">
+<img alt="funnel_and_battery" src="https://github.com/user-attachments/assets/3043805e-dfa2-4166-a8af-a975ba2626bf" width=500px>
+</div>
 
 From here, insert wires from stepper motor, fan, and T-plug connector into appropriate screw terminals on the PCB. Wires must line up with pins:
 - 1A/1B/2B/2A from motor driver must match the correct wires on the stepper motor
