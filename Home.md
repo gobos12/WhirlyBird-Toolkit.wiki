@@ -1,6 +1,6 @@
 Welcome to the WhirlyBird-Toolkit wiki!
 
-Here, you can find step-by-step instructions on how to solder, assembly, and test the Whirly Bird Smell Engine device. 
+These instructions will guide you through the process of printing parts, soldering components to the PCB, assembling the device, and testing the complete Whirly Bird Smell Engine system.
 
 ## Contents
 - [3D Printing](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/3D-Print)
