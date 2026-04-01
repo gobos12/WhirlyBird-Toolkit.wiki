@@ -9,7 +9,7 @@ The [whirly_bird_web.ino](url) Arduino file is set up to run out-the-box.
 
 ### Adding Odorants
 
-The first channel is a designated clean air channel. Use channels 2, 3, and 4 for your diluted odorants. You should only need to insert 0.1mL of solution into each channel. Be sure to mark down which odorants went into which channels when inserting odorants. 
+The first channel is a designated clean air channel. Use channels 2, 3, and 4 for your diluted odorants. Use the syringes to insert the odorants into the self-healing injection ports for each channel. You should only need to insert 0.1mL of solution for each odorant. Be sure to mark down which odorants went into which channels when inserting odorants. 
 
 ### Arduino
 
