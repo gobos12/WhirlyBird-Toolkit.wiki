@@ -1,11 +1,14 @@
 ## Items needed
 - 3D printer
-- PLA (~272 grams)
-- stl files
+- PLA or PETG filament (~272 grams)
+- .stl files
 
 ## Instructions
 
-The [`whirlybird_bambu.3mf`](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/housing/whirlybird_bambu.3mf) file is an example preset for a Bambu Labs P1S printer with a 256mm x 256mm plate. All the individual stl files are available in the [`stl`](https://github.com/gobos12/WhirlyBird-Toolkit/tree/main/housing/stl) folder. 
+The [`whirlybird_bambu.3mf`](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/housing/whirlybird_bambu.3mf) file is an example preset with all the necessary 3D models on a Bambu Labs P1S printer with a 256mm x 256mm plate. All the individual stl files are available in the [`stl`](https://github.com/gobos12/WhirlyBird-Toolkit/tree/main/housing/stl) folder. 
+
+> [!NOTE]
+Make sure to print each model at 100% scale.
 
 <div align="center">
 
