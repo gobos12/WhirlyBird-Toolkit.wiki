@@ -20,6 +20,7 @@
 ## Tools needed
 - Phillips-Head Screwdriver
 - Hex wrench (2mm, 2.5mm)
+- Crescent wrench
 - Scissors
 
 ## Instructions
@@ -28,7 +29,7 @@
 
 A detailed list of each 3D printed component and their corresponding titles can be found here: [3D Print](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/3D-Print)
 
-1. Screw the pneumatic male **elbow** push-to-connect fitting into the left thread of the spinner housing and the pneumatic male **straight** push-to-connect fitting into the right thread. To avoid overtightening the pipe-thread components, first tighten each fitting by hand, then use a wrench to tighten by an additional quarter turn. 
+1. Screw the pneumatic male **elbow** push-to-connect fitting into the left thread of the spinner housing and the pneumatic male **straight** push-to-connect fitting into the right thread. To avoid overtightening the pipe-thread components, first tighten each fitting by hand, then use a crescent wrench to tighten by an additional quarter turn. 
 
 <div align="center">
 <img alt="spinner_with_pipes" src="https://github.com/user-attachments/assets/58ad5f5a-ed14-494b-b933-2f40e35b1b64" width=400px>
@@ -68,7 +69,7 @@ To hold the odorants in the whirly bird, cut up a sponge so that it fits in the 
 
 ### Motor Driver Set-up
 
-Before connected the wires from the motors to the PCB, the current limit on the A4988 motor driver must be adjusted. Follow the links below for detailed instructions on adjusting the current limit for your driver.
+Before connecting the wires from the motors to the PCB, the current limit on the A4988 motor driver must be adjusted. Follow the links below for detailed instructions on adjusting the current limit for your driver.
 
 - [A4988 Stepper Motor Driver Carrier: Current Limiting](https://www.pololu.com/product/1182#:~:text=enable%20the%20board.-,Current%20limiting,-One%20way%20to)
 - [StepStick: Adjusting and testing the current](https://reprap.org/wiki/StepStick#Adjusting_and_testing_the_current)
@@ -81,12 +82,15 @@ The funnel can be inserted into the inner push-to-connect fitting. It should sit
 <img alt="funnel_and_battery" src="https://github.com/user-attachments/assets/3043805e-dfa2-4166-a8af-a975ba2626bf" width=500px>
 </div>
 
+> [!CAUTION]
+Check the polarity of the JST connector on the microcontroller before connecting the LiPo battery. If the polarity of the battery does not match the polarity of the MCU, then swap the wires in the male JST connector on the battery. Visit [this Digikey blog](https://www.digikey.com/en/maker/blogs/2025/reversing-the-polarity-on-lipo-battery-jst-connectors) for detailed step-by-step instructions on flipping the polarity of JST connectors. 
+
 From here, insert wires from stepper motor, fan, and T-plug connector into appropriate screw terminals on the PCB. Wires must line up with pins:
 - 1A/1B/2B/2A from motor driver must match the correct wires on the stepper motor
 - Red to power & Black to ground for T-plug
 - Black to OUT1 & Red to OUT2 for the fan
 
-Once connected, the PCB and wires can be tucked into the housing. The final assembly should look like this: 
+Once connected, tuck the PCB and wires into the housing. The batteries can then be connected in the following order: first, plug the 3.7V LiPo battery into the JST connector on the SparkFun MCU, followed by connecting the 11.1V battery via the T-plug connector. The final assembly should look like this: 
 <div align="center">
 <img alt="final_assembly" src="https://github.com/user-attachments/assets/42a322d0-0862-42ee-abc6-61b825d16c8e" width=500px>
 </div>
