@@ -17,18 +17,18 @@
 
 ## Instructions
 
-There are 11 separate components to solder onto the PCB: 6 female header pin strips, 4 2-pin screw terminal blocks, and 1 100uF capacitor. Everything should be soldered onto the top of the board.
+There are 11 separate components to solder onto the PCB: six female header pin strips, four 2-pin screw terminal blocks, and one 100uF capacitor. Everything should be soldered to the top of the board.
 
 ### Header pins
 
 Use a wire cutter to break up the female header pins to fit the holes on the PCB. The lengths are broken down below: 
 
-- ESP32 Microcontroller: 1x12, 1x16
-- Stepstick: 2x8
-- DRV8874: 2x7
+- ESP32 Microcontroller: 1 × 12 pins, 1 × 16 pins
+- Stepstick: 2 × 8 pins
+- DRV8874: 2 × 7 pins
 
 > [!TIP]
-When soldering the header pins onto the board, soldering the ends on first and test the fit for each component. If its too narrow or too crooked, adjust the header pins by melting the solder on one end and moving the pins into place. 
+When soldering the header pins to the board, temporarily insert them into the corresponding component to ensure perfect alignment. Solder the four corners first with the component in place, then remove the component before completing soldering to minimize the risk of overheating any sensitive electronics. 
 
 <div align="center">
 <img alt="headers_with_arrows" src="https://github.com/user-attachments/assets/09dede52-a983-492b-9cc9-453aaa584618" width=500px>
@@ -44,10 +44,10 @@ Make sure that the polarity of the capacitor matches the polarity on the board b
 
 ### Lipo Battery
 
-To turn the device on and off, you can solder the power wire of the 3.7V battery to a toggle switch. Cut the red wire of the battery in half. Solder the wire connected to the battery to the outer pin ("off"), and solder the wire connected to the JST to the inner pin ("on"). Make sure to use heat shrink to protect the soldered connections. The switch should look like this: 
+To add an on/off switch, connect the toggle switch in series with the battery's positive (red) wire. Cut the red wire in half, then solder the wire from the battery to the outer pin of the switch ("off") and the wire leading to the JST connector to the center pin of the switch ("on"). Cover the soldered connections with heat shrink for protection. The switch should look like this: 
 
 <div align="center">
-<img alt="lipo_switch" src="https://github.com/user-attachments/assets/e2cd2071-58a6-40bf-b72e-2789f54fef62" width=500px>
+<img alt="lipo_switch" src="https://github.com/user-attachments/assets/feded3fb-91bf-4128-884e-caec179b1b66" width=500px>
 </div>
 
 > [!CAUTION]
