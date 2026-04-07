@@ -7,3 +7,12 @@ These instructions will guide you through the process of printing parts, solderi
 - [Soldering](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering)
 - [Device Assembly](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Device-Assembly)
 - [Device Testing](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Testing)
+
+
+## Resources
+
+External resources to provide extra information on some of the components used for this project. 
+- [SparkFun Thing Plus - ESP32-C6](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/hardware_overview/)
+- [DRV8874 Single Brushed DC Motor Driver Carrier](https://www.pololu.com/product/4035#:~:text=Using%20the%20motor%20driver)
+- [A4988 Stepper Motor Driver Carrier](https://www.pololu.com/product/1182#:~:text=is%20also%20available.%29-,Using%20the%20driver,-Minimal%20wiring%20diagram)
+- [StepStick - Allegro A4988 Breakout Board](https://reprap.org/wiki/StepStick)
