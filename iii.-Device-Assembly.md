@@ -67,6 +67,9 @@ To hold the odorants in the whirly bird, cut up a sponge so that it fits in the 
 <img alt="spinner_with_lid" src="https://github.com/user-attachments/assets/cbeec8fc-a218-4625-90d1-f42ee6e215df" width=400px>
 </div>
 
+>[!TIP]
+Sponges typically come with a coarse scrubbing layer. To remove it more easily, use scissors to cut the sponge down to the desired size, and then cut the scrubbing layer off. <div align="center"><img alt="sponge-diagram" src="https://github.com/user-attachments/assets/405dd098-9e8e-4d83-af84-caaae521af49" width=800px></div>
+
 ### Motor Driver Set-up
 
 Before connecting the wires from the motors to the PCB, the current limit on the A4988 motor driver must be adjusted. Follow the links below for detailed instructions on adjusting the current limit for your driver.
@@ -90,7 +93,16 @@ From here, insert wires from stepper motor, fan, and T-plug connector into appro
 - Red to power & Black to ground for T-plug
 - Black to OUT1 & Red to OUT2 for the fan
 
+<div align="center">
+<img alt="pcb-connections" src="https://github.com/user-attachments/assets/d72dc280-bb1f-47fb-82b9-43ce4702886b" width=500px>
+</div>
+
+The image above shows an example pinout with the [STEPPERONLINE Nema](https://www.amazon.com/STEPPERONLINE-Bipolar-Stepper-22-6oz-Extruder/dp/B00PNEQ79Q/ref=pd_ci_mcx_di_int_sccai_cn_d_sccl_1_2/139-9856564-1198653?pd_rd_w=4JyAg&content-id=amzn1.sym.751acc83-5c05-42d0-a15e-303622651e1e&pf_rd_p=751acc83-5c05-42d0-a15e-303622651e1e&pf_rd_r=SBNCHBW8GVN8R1NES49F&pd_rd_wg=SHADj&pd_rd_r=339b7a33-0ff6-4fee-91b0-f9a9758cd403&pd_rd_i=B00PNEQ79Q&psc=1) bipolar stepper motor, where the A+ wire maps to 1A, A- to 1B, B+ to 2A, and B- to 2B. 
+
+---
+
 Once connected, tuck the PCB and wires into the housing. The batteries can then be connected in the following order: first, plug the 3.7V LiPo battery into the JST connector on the SparkFun MCU, followed by connecting the 11.1V battery via the T-plug connector. The final assembly should look like this: 
 <div align="center">
-<img alt="final_assembly" src="https://github.com/user-attachments/assets/42a322d0-0862-42ee-abc6-61b825d16c8e" width=500px>
+<img align="center" alt="housing-no-pcb" src="https://github.com/user-attachments/assets/7b18d021-70a7-4092-9506-feaae83da789" width=400px>
+<img align="center" alt="housing-with-pcb" src="https://github.com/user-attachments/assets/a60fbf47-d7a6-4870-9e83-44b264aaca82" width=445px>
 </div>
