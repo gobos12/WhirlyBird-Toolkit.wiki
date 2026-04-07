@@ -2,7 +2,7 @@
 
 | quantity | item |
 | :---: | :--- |
-| 1 | PCB |
+| 1 | [PCB](https://github.com/gobos12/WhirlyBird-Toolkit/tree/main/pcb) |
 | 2 | [2.54mm Single-Row Female Header Pin Strips](https://www.amazon.com/Ferwooh-Single-Straight-Connector-Spacing/dp/B0CZ6X313F/ref=sr_1_3?crid=US6WIFSIQTS5&dib=eyJ2IjoiMSJ9.my1z_XJlQFrNgZNH_tsevyGhxeroAV_GrkD1v3mq-l-EtsahWNXy2TYaM2TueWiXIDbtKy9RF10F2vGIqxGueubjk3En9PzsK2_oeBqGFjwHsGdqLyPLcikoTg2ANkXN_g8WdcjjoyTeeryDb4otbrD2F5QHT2PJKgQyjCGpXa6SZMMkIlxcRjw1wPptoLG6zMM7mcuKuWqJP4NXeIcb2OjA8s97SKZz4DDHVEWzmgjvkw1qmWaES9VPLUnLilbyCV_p81nJ3X8RusqQmU8BwwvGcwFrQOUZLhRq6JdRYls.f7Wraln_ea3LBTK5WRglxtBS-fjCMrcivr5IJiikoDI&dib_tag=se&keywords=female+header+pins&qid=1771975816&s=industrial&sprefix=female+header+pins%2Cindustrial%2C179&sr=1-3)|
 | 1 | 100uF Capacitor |
 | 4 | [5mm 2-pin Screw Terminals](https://www.amazon.com/Tnisesm-0-2inch-Terminal-Connector-Spliced/dp/B088LVP6ML/ref=sr_1_5?crid=2JHLIBVCDG65J&dib=eyJ2IjoiMSJ9.uQWsEzYFsjbim6P-C0iVRhltuyg3Qi4wRKIrcxJHQj2P0w06UqYR9yRPdl65Ua0Oay9BXFHDb06CfmU8Dh3l3fmSlw9Lfz2Wy7yRyYN_bo9Xwq2ywzY-6kGMNt5ecmybu5dN3zEpsA8MWSB5ytyjjqQD3XvefpVzNYZRwhSUME3e0j3-HDxj5OBJmwYRzkuY_7IcNmfaA5oMKRFW3KKznmXk4cDesE0lDxay1eDXXFU.JoD7I1hehTal983xVOpgVHRy8pKQZHxs1wmdawMyD-I&dib_tag=se&keywords=screw%2Bterminal%2Bblocks&qid=1770930406&sprefix=screw%2Bterminal%2Bblock%2Caps%2C183&sr=8-5&th=1) |
@@ -40,14 +40,18 @@ The screw terminals should be facing outwards.
 
 ### Capacitor
 
-Make sure that the polarity of the capacitor matches the polarity on the board before soldering. The capcaitor should be soldered as close to the board as possible. 
+Make sure that the polarity of the capacitor matches the polarity on the board before soldering. The capacitor should be soldered as close to the board as possible. 
+
+<div align="center">
+<img alt="capacitor" src="https://github.com/user-attachments/assets/f483ed43-8210-4460-b36c-86ec13a49695" width=500px>
+</div>
 
 ### Lipo Battery
 
 To add an on/off switch, connect the toggle switch in series with the battery's positive (red) wire. Cut the red wire in half, then solder the wire from the battery to the outer pin of the switch ("off") and the wire leading to the JST connector to the center pin of the switch ("on"). Cover the soldered connections with heat shrink for protection. The switch should look like this: 
 
 <div align="center">
-<img alt="lipo_switch" src="https://github.com/user-attachments/assets/feded3fb-91bf-4128-884e-caec179b1b66" width=500px>
+<img alt="lipo_switch" src="https://github.com/user-attachments/assets/1aa27e87-3928-4a3c-8cd4-0655912aa766" width=500px>
 </div>
 
 > [!CAUTION]
