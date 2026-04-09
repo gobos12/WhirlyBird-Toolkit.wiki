@@ -74,3 +74,5 @@ The T-shaped fitting in the center can be disconnected and reconnected when putt
 <img alt="mount1" src="https://github.com/user-attachments/assets/d788a5bb-1cf6-4e0c-9145-a7f609bc60d7" width=200px>
 <img alt="mount2" src="https://github.com/user-attachments/assets/aff2030b-0599-431b-93fb-8cf185f3ca0d" width=200px>
 </div>
+
+A short video of myself putting on the backpack with the attached tubing: [Mounting the Whirly Bird (youtube)](https://youtube.com/shorts/7OVXEoqKgjQ)
