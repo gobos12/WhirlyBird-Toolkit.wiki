@@ -81,12 +81,12 @@ Before connecting the wires from the motors to the PCB, the current limit on the
 
 The funnel can be inserted into the inner push-to-connect fitting. It should sit snugly in the push-to-connect fitting, so that you can't tug it out without pushing down the pneumatic connector. Before inserting the fan into the funnel, the 3.7V LiPo battery with the [connected toggle switch](https://github.com/gobos12/WhirlyBird-Toolkit/wiki/Soldering#lipo-battery) should be inserted into the hole on the opposite side of the funnel, as shown in the images below. Once secured, the fan and 11.1V battery can be placed inside the housing. 
 
+>[!NOTE]
+For extra stability, insert a screw through the vents on the bottom of the outer housing and into one of the fan's mounting holes. Optional spacers ([Fan Spacer 10mm.stl](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/housing/stl/Fan%20Spacer%2010mm.stl) and [Fan Spacer 12mm.stl](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/housing/stl/Fan%20Spacer%2012mm.stl)) are available if you'd like to add clearance between the fan and the housing. 
+
 <div align="center">
 <img alt="funnel_and_battery" src="https://github.com/user-attachments/assets/3043805e-dfa2-4166-a8af-a975ba2626bf" width=500px>
 </div>
-
-> [!CAUTION]
-Check the polarity of the JST connector on the microcontroller before connecting the LiPo battery. If the polarity of the battery does not match the polarity of the MCU, then swap the wires in the male JST connector on the battery. Visit [this Digikey blog](https://www.digikey.com/en/maker/blogs/2025/reversing-the-polarity-on-lipo-battery-jst-connectors) for detailed step-by-step instructions on flipping the polarity of JST connectors. 
 
 From here, insert wires from stepper motor, fan, and T-plug connector into appropriate screw terminals on the PCB. Wires must line up with pins:
 - 1A/1B/2B/2A from motor driver must match the correct wires on the stepper motor
@@ -107,7 +107,9 @@ Once connected, tuck the PCB and wires into the housing. The batteries can then 
 <img align="center" alt="housing-with-pcb" src="https://github.com/user-attachments/assets/a60fbf47-d7a6-4870-9e83-44b264aaca82" width=445px>
 </div>
 
-<br></br>
+> [!CAUTION]
+Check the polarity of the JST connector on the microcontroller before connecting the LiPo battery. If the polarity of the battery does not match the polarity of the MCU, then swap the wires in the male JST connector on the battery. Visit [this Digikey blog](https://www.digikey.com/en/maker/blogs/2025/reversing-the-polarity-on-lipo-battery-jst-connectors) for detailed step-by-step instructions on flipping the polarity of JST connectors. 
+
 
 Before attaching the outer frame lid, make sure the holes in the spinner's clean air compartment line up with the holes on the spinner housing. By doing this, you are 'homing' the stepper motor, ensuring that the motor turns to the right channel at the correct angle such that the fan can blow over the scented sponged and out of the whirly bird. 
 
