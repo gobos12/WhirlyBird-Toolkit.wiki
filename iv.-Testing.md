@@ -25,7 +25,7 @@ The first channel is a designated clean air channel. Use channels 2, 3, and 4 fo
     + [ESP Async WebServer](https://github.com/ESP32Async/ESPAsyncWebServer) by ESP32Async
     + [AccelStepper](https://www.airspayce.com/mikem/arduino/AccelStepper/) by Mike McCauley
 3. Navigate to the boards manager and download the [esp32](https://github.com/espressif/arduino-esp32) boards library by Espressif Systems.
-4. You can update the web server code in Arduino to ensure the button names have the correct odorants for each channel (line 73). By default, Benzaldehyde is in channel 2, Geosmin is in channel 3, and D-limonene is in channel 4. 
+4. You can update the web server code in Arduino to ensure the button names have the correct odorants for each channel (line 105). 
 5. Connect the ESP32 microcontroller to your machine via USB-C. Arduino will automatically detect the microcontroller and its connected port. Make sure the board type matches the board you are using (for example, "Sparkfun ESP32-C6 Thing Plus" for the ESP32-C6 Microcontroller). 
 6. Upload the code to the board.
 
