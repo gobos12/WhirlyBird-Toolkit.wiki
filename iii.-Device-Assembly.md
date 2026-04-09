@@ -106,3 +106,12 @@ Once connected, tuck the PCB and wires into the housing. The batteries can then 
 <img align="center" alt="housing-no-pcb" src="https://github.com/user-attachments/assets/7b18d021-70a7-4092-9506-feaae83da789" width=400px>
 <img align="center" alt="housing-with-pcb" src="https://github.com/user-attachments/assets/a60fbf47-d7a6-4870-9e83-44b264aaca82" width=445px>
 </div>
+
+<br></br>
+
+Before attaching the outer frame lid, make sure the holes in the spinner's clean air compartment line up with the holes on the spinner housing. By doing this, you are 'homing' the stepper motor, ensuring that the motor turns to the right channel at the correct angle such that the fan can blow over the scented sponged and out of the whirly bird. 
+
+<div align="center">
+<img align="center" alt="valve-line-up" src="https://github.com/user-attachments/assets/78e39d28-6314-40d9-94ce-5314e5a1c63e" width=300px>
+<img align="center" alt="valves-with-lid" src="https://github.com/user-attachments/assets/220948ca-41c7-472e-87ee-a72d00743d68" width=300px>
+</div>
