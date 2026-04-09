@@ -11,8 +11,6 @@
 
 ## Instructions
 
-The [whirly_bird_web.ino](url) Arduino file is set up to run out-the-box. 
-
 ### Diluting Odorants
 
 Odorants can be purchased from [Perfumer's World](https://www.perfumersworld.com/perfume-supplies.php), which offers a wide variety of aromatic chemicals. Although many are pre-diluted with odorless solvents like TEC or DPG, their odors can still be quite strong. 
@@ -25,7 +23,9 @@ The first channel is a designated clean air channel. Use channels 2, 3, and 4 fo
 
 ### Arduino
 
-1. Download [whirly_bird_web.ino](url).
+The [whirly_bird.ino](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/whirly_bird/whirly_bird.ino) Arduino file is set up to run out-the-box. To flash the code onto your microcontroller: 
+
+1. Download [whirly_bird.ino](https://github.com/gobos12/WhirlyBird-Toolkit/blob/main/whirly_bird/whirly_bird.ino).
 2. In Arduino, navigate to the library manager and download the following libraries:  
     + [Async TCP](https://github.com/ESP32Async/AsyncTCP) by ESP32Async
     + [ESP Async WebServer](https://github.com/ESP32Async/ESPAsyncWebServer) by ESP32Async
