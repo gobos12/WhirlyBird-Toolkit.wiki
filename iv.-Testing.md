@@ -13,9 +13,15 @@
 
 The [whirly_bird_web.ino](url) Arduino file is set up to run out-the-box. 
 
+### Diluting Odorants
+
+Odorants can be purchased from [Perfumer's World](https://www.perfumersworld.com/perfume-supplies.php), which offers a wide variety of aromatic chemicals. Although many are pre-diluted with odorless solvents like TEC or DPG, their odors can still be quite strong. 
+
+You can further dilute these chemicals with distilled water or mineral oil. A dilution of 1 part odorant to 10 parts solvent provides a strong, yet manageable scent when used with this device, but feel free to adjust this ratio as needed. If you are new to olfaction devices like the Whirly Bird, we recommend starting with [Geosmin](https://www.perfumersworld.com/view.php?pro_id=5YW18061), [D-Limonene](https://www.perfumersworld.com/view.php?pro_id=3CQ00276), or [Benzaldehyde](https://www.perfumersworld.com/view.php?pro_id=4FN00049). While they are generally considered safe when used properly, you should always handle chemicals with care. Work in a well-ventilated area, avoid direct inhalation, and follow basic lab safety practices when mixing and testing your odors. 
+
 ### Adding Odorants
 
-The first channel is a designated clean air channel. Use channels 2, 3, and 4 for your diluted odorants. Use the syringes to insert the odorants into the self-healing injection ports for each channel. You should only need to insert 0.1mL of solution for each odorant. Be sure to mark down which odorants went into which channels when inserting odorants. 
+The first channel is a designated clean air channel. Use channels 2, 3, and 4 for your diluted odorants. Use the syringes to insert the odorants into the self-healing injection ports for each channel. You should only need to insert 0.1mL of solution for each odorant. Be sure to mark down which odorants went into which channels when inserting odorants for future reference. 
 
 ### Arduino
 
